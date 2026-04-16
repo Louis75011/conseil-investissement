@@ -24,8 +24,8 @@ export default function TrustSection() {
                                 {
                                     icon: Users,
                                     title: 'Approche Humaine',
-                                    text: 'La finance est souvent perçue comme froide. Mon approche remet l'humain et vos projets de vie au centre de la discussion.',
-                },
+                                    text: "La finance est souvent perçue comme froide. Mon approche remet l'humain et vos projets de vie au centre de la discussion.",
+                                },
                                 {
                                     icon: Target,
                                     title: 'Pédagogie Avant Tout',
